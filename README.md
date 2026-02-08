@@ -1,73 +1,112 @@
-# Welcome to your Lovable project
+# 📘 Study Prep AI
 
-## Project info
+Study Prep AI is a web-based learning assistance platform designed to help students prepare effectively for exams by organizing study materials, practicing questions, and tracking learning progress. The project focuses on providing a simple, user-friendly interface combined with intelligent features to support self-paced learning.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🎯 Objectives
 
-There are several ways of editing your application.
+* To assist students in organizing their study preparation efficiently
+* To provide structured learning resources and practice workflows
+* To improve productivity and consistency in exam preparation
+* To build a scalable and easy-to-use study support system
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🚀 Features
 
-Changes made via Lovable will be committed automatically to this repo.
+* 📚 Centralized study content management
+* 📝 Practice and preparation support
+* 📊 Progress tracking and structured learning flow
+* 💻 Responsive and clean user interface
+* 🔐 User-friendly navigation and design
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠️ Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+**Frontend**
 
-Follow these steps:
+* HTML
+* CSS
+* JavaScript
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+**Backend / Logic**
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+* JavaScript-based logic (can be extended)
 
-# Step 3: Install the necessary dependencies.
-npm i
+**Tools**
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+* Git & GitHub
+* VS Code
+
+*(The project is designed to be extensible for future enhancements.)*
+
+---
+
+## 📂 Project Structure
+
+```
+study-prep-ai/
+│
+├── public/            # Static assets
+├── src/               # Application source code
+├── components/        # Reusable UI components
+├── styles/            # CSS files
+├── utils/             # Helper functions
+├── index.html         # Entry point
+└── README.md          # Project documentation
 ```
 
-**Edit a file directly in GitHub**
+*(Structure may vary based on updates and enhancements.)*
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## ⚙️ How to Run the Project
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. Clone the repository:
 
-## What technologies are used for this project?
+```bash
+git clone https://github.com/logitha-b/study-prep-ai.git
+```
 
-This project is built with:
+2. Navigate into the project folder:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```bash
+cd study-prep-ai
+```
 
-## How can I deploy this project?
+3. Open the project in VS Code:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+```bash
+code .
+```
 
-## Can I connect a custom domain to my Lovable project?
+4. Run using Live Server or open `index.html` in a browser.
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 📈 Future Enhancements
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+* User authentication and profiles
+* Personalized study recommendations
+* Performance analytics and dashboards
+* Integration with quizzes and mock tests
+* Backend and database integration
+
+---
+
+## 👩‍💻 Author
+
+**Logitha B**
+**Madhumitha E**
+**Priyadharshini S**
+GitHub: [https://github.com/logitha-b](https://github.com/logitha-b)
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
+
+
